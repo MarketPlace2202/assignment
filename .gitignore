@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output directories & application logs
+logs/
+Task/output/
+
+# OS metadata
+.DS_Store
+Thumbls.db
